@@ -16,3 +16,4 @@
 local.properties
 logcat.txt
 build_output.txt
+temp_gradle/
